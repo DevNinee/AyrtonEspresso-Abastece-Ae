@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayrton Espresso </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="checkered-border"></div>
+    <div class="container">
+        <div class="helmet-stripe"></div>
+
+        <div class="windshield">
+            <div class="eye left">
+                <div class="pupil"></div>
+            </div>
+            <div class="eye right">
+                <div class="pupil"></div>
+            </div>
+        </div>
+        <!-- A boca deve ficar aqui, embaixo do para-brisa! -->
+        <div class="mouth-container">
+            <div class="mouth"></div>
+        </div>
+        <div class="checkered-border"></div>
+        <h1>Ayrton Espresso</h1>
+        <div class="checkered-border"></div>
+
+        <ul class="precos-lista">
+            <li>Gasolina <span>R$ 6,79</span></li>
+            <li>Etanol <span>R$ 5,79</span></li>
+            <li>Diesel <span>R$ 5.99</span></li>
+        </ul>
+
+        <form id="formCombustivel">
+            <div class="field-group">
+                <label for="combustivel">Tipo de Combustível</label>
+                <select name="combustivel" id="combustivel">
+                    <option value="">Selecione a opção</option>
+                    <option value="gasolina">Gasolina</option>
+                    <option value="etanol">Etanol</option>
+                    <option value="diesel">Diesel</option>
+                </select>
+            </div>
+
+            <div class="field-group">
+                <label for="litros">Quantidade (litros)</label>
+                <input type="number" id="litros" step="0.1" min="0" placeholder="0.0">
+            </div>
+
+            <!-- Botão invisível para permitir o Enter sem mudar o layout, se necessário -->
+            <button type="submit" style="display:none;"></button>
+        </form>
+
+        <div class="result-area">
+            <p class="result-label">Valor Total</p>
+            <p id="resultado">R$ 0,00</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
